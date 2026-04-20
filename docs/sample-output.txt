@@ -1,0 +1,98 @@
+Student Record Tracker
+Session time: 2026-04-18 15:25:02
+Data file: out\crud-test-data.csv
+Loaded records: 2
+
+===== Main Menu =====
+1. Add student record
+2. View all student records
+3. Search student by ID
+4. Update student record
+5. Delete student record
+6. Import records from CSV/JSON
+7. Export records to CSV/JSON
+8. Save records
+0. Exit
+Choose an option: 1
+
+Add Student Record
+Generated ID: STU-0003
+First name: Test
+Last name: User
+Email: wrong-email
+Email must be in a valid format, for example name@example.com.
+Email: test.user@example.com
+Phone: +996 555 000 111
+Address: Test City
+Date of birth (YYYY-MM-DD): 2009-01-01
+Grade level: 9
+Class/group: 9-C
+GPA (0.0 - 4.0): 3.20
+Attendance percentage (0 - 100): 88
+Guardian name: Parent User
+Guardian phone: +996 700 000 111
+Notes (optional): Temporary test record
+Student record created and saved.
+
+Choose an option: 2
+
+Student Records
+ID         Name                   Grade    Class        GPA     Attend    Standing
+--------------------------------------------------------------------------------------------
+STU-0001   Aida Toktonalieva      11       11-A         3.80    96.0%     Excellent
+STU-0002   Emir Sadykov           10       10-B         2.95    84.5%     Good
+STU-0003   Test User              9        9-C          3.20    88.0%     Good
+
+Choose an option: 4
+Student ID to update: STU-0003
+Press Enter to keep the current value.
+First name [Test]: Tested
+Last name [User]: User
+Email [test.user@example.com]: tested.user@example.com
+Phone [+996 555 000 111]: +996 555 000 111
+Address [Test City]: Updated Test City
+Date of birth [2009-01-01]: 2009-01-01
+Grade level [9]: 9
+Class/group [9-C]: 9-C
+GPA [3.2]: 3.40
+Attendance percentage [88.0]: 91.5
+Guardian name [Parent User]: Parent User
+Guardian phone [+996 700 000 111]: +996 700 000 111
+Notes [Temporary test record]: Updated after validation test
+Student record updated and saved.
+
+Choose an option: 3
+Student ID to search: STU-0003
+
+ID: STU-0003
+Name: Tested User
+Email: tested.user@example.com
+Phone: +996 555 000 111
+Address: Updated Test City
+Date of birth: 2009-01-01
+Grade level: 9
+Class/group: 9-C
+GPA: 3.40
+Attendance: 91.5%
+Academic standing: Good
+Guardian: Parent User
+Guardian phone: +996 700 000 111
+Notes: Updated after validation test
+
+Choose an option: 5
+Student ID to delete: STU-0003
+Delete this record? Type YES to confirm: YES
+Student record deleted.
+
+Choose an option: 6
+Import file path: out\test-export.json
+Import format (csv/json, blank = use file extension):
+Import finished. Added: 0, updated: 2, skipped: 0.
+
+Choose an option: 7
+Export format (csv/json): csv
+Export file path (blank = exports\students_export.csv): out\test-export.csv
+Export complete: out\test-export.csv
+
+Choose an option: 0
+Records saved. Goodbye.

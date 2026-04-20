@@ -1,0 +1,3 @@
+id,first_name,last_name,email,phone,address,date_of_birth,grade_level,class_group,gpa,attendance_percentage,guardian_name,guardian_phone,notes
+STU-0001,Aida,Toktonalieva,aida.toktonalieva@example.com,+996 555 123 456,Bishkek Kyrgyzstan,2007-04-12,11,11-A,3.80,96.0,Nurlan Toktonaliev,+996 700 111 222,Excellent participation in class projects
+STU-0002,Emir,Sadykov,emir.sadykov@example.com,+996 555 987 654,Osh Kyrgyzstan,2008-09-03,10,10-B,2.95,84.5,Aigul Sadykova,+996 700 333 444,Needs extra practice in algebra
